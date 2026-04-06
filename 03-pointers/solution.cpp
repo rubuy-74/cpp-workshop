@@ -10,7 +10,7 @@ float get_ratio(float price, float cost) {
 int get_tax(float price, float cost) {
 	float ratio = get_ratio(price,cost);
 	int tax = 0;
-	if (ratio > 2) {
+	if (ratio >= 2) {
 		tax = price * 0.10;
 	}
 	return tax;
